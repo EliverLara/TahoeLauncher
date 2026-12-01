@@ -71,6 +71,10 @@
       <label>Show description in list items</label>
       <default>true</default>
     </entry>
+    <entry name="alwaysShowScrollbar" type="Bool">
+      <label>Keep the scrollbar visible whenever the content overflows, instead of only while scrolling</label>
+      <default>false</default>
+    </entry>
 
     <entry name="showSessionActionsButton" type="Bool">
       <label>Show session actions button(shutdown, logout, restart...)</label>

@@ -91,7 +91,6 @@ ListView {
 		height: listView.height
 		anchors.right: listView.right
 		visible: showScrollbar
-		active: listView.movedWithWheel
 	}
 
     Kirigami.WheelHandler {

@@ -50,8 +50,6 @@ GridView {
         height: grid.height
         width: 12
         anchors.right: grid.right
-        active: grid.movedWithWheel
-
     }
 
     Kirigami.WheelHandler {
