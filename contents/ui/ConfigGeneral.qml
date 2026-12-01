@@ -57,6 +57,7 @@ KCM.SimpleKCM {
 
     property alias cfg_compactListItems: compactListItems.checked
     property alias cfg_showListItemDescription: showListItemDescription.checked
+    property alias cfg_alwaysShowScrollbar: alwaysShowScrollbar.checked
 
     property alias cfg_showSessionActionsButton: showSessionActionsButton.checked
 
@@ -257,6 +258,11 @@ KCM.SimpleKCM {
     CheckBox {
       id: showListItemDescription
       text: i18n("Show list item description")
+    }
+    CheckBox {
+      id: alwaysShowScrollbar
+      Kirigami.FormData.label: i18n("Scrollbar:")
+      text: i18n("Always show scrollbar")
     }
     Item {
         Kirigami.FormData.isSection: true

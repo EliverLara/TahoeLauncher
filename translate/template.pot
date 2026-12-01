@@ -152,6 +152,14 @@ msgid "Show list item description"
 msgstr ""
 
 #: ../contents/ui/ConfigGeneral.qml
+msgid "Scrollbar:"
+msgstr ""
+
+#: ../contents/ui/ConfigGeneral.qml
+msgid "Always show scrollbar"
+msgstr ""
+
+#: ../contents/ui/ConfigGeneral.qml
 msgid "Use system font settings"
 msgstr ""
 
