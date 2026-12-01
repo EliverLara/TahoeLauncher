@@ -76,7 +76,6 @@ PlasmoidItem {
         flat: true
         sorted: true
         showSeparators: false
-        showRootSeparator: false
         appletInterface: kicker
 
         showAllApps: true
@@ -93,6 +92,12 @@ PlasmoidItem {
         }
 
         Component.onCompleted: {
+            // Only exists in newer Plasma releases; assigning it declaratively
+            // makes the applet fail to load on older ones (e.g. 6.3).
+            if ("showRootSeparator" in rootModel) {
+                rootModel.showRootSeparator = false
+            }
+
             favoritesModel.initForClient("org.kde.plasma.kicker.favorites.instance-" + Plasmoid.id)
 
            // kicker.logListModel("rootmodel", rootModel);
