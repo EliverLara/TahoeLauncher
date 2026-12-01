@@ -14,6 +14,7 @@
 		"Description[it]": "Un Lanciatore moderno ispirato a MacOS",
 		"Description[nl]": "Een moderne programmastarter voor Plasma, geïnspireerd op die van macOS!",
 		"Description[pl]": "Nowoczesny launcher dla Plasma inspirowany macOS!",
+		"Description[zh_CN]": "一款受 macOS 启发的现代化 Plasma 应用程序启动器！",
 		"EnabledByDefault": true,
 		"Icon": "start-here-kde",
 		"Id": "TahoeLauncher",
@@ -22,6 +23,7 @@
 		"Name[he]": "משגר Tahoe",
 		"Name[nl]": "Tahoe-programmastarter",
 		"Name[pl]": "Tahoe Launcher",
+		"Name[zh_CN]": "Tahoe 启动器",
 		"Version": "0.1",
 		"Website": "https://github.com/EliverLara/TahoeLauncher"
 	},
